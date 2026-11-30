@@ -255,31 +255,44 @@
     "hubUrl": "/case-studies/1keyforge-pro-detail.html"
   },
   {
-    "slug": "beekeepers-journey",
-    "title": "The Beekeeper's Journey",
-    "subtitle": "Independent Game",
-    "icon": "🐝",
+    "slug": "loadout",
+    "title": "Loadout",
+    "subtitle": "Alternative Weapon Loadout Wheel",
+    "icon": "◈",
     "category": "personal",
-    "description": "A cozy simulation game built as a single self-contained HTML5/Canvas file — vanilla JS, no frameworks. Features a living economy, NPCs, a full day/night weather cycle, foraging with procedural trees and flowers, four hive-maintenance minigames, fishing, a gear shop, and van paint customization.",
+    "description": "An independent GTA VI UI concept that puts the weapon wheel on the in-game phone. Players can browse weapons and items, compare stats, review fitted mods, and confirm a loadout between encounters.",
     "textSections": [
       {
-        "heading": "Behind the Build",
-        "body": "Every system — economy, weather, NPC behavior, minigames — runs in one dependency-free HTML file, built and tuned incrementally over many passes."
+        "heading": "Preview and equip",
+        "body": "The side arc keeps available options within reach while the detail panel shows the focused item. Coral follows the current preview and light blue marks the equipped choice. The Equip button commits the selection."
+      },
+      {
+        "heading": "Prototype and motion",
+        "body": "L2 and R2 browse the arc, R1 switches tabs, and Mods opens a simulated handoff to weapon customization. The Rive prototype uses a Luau Node to animate focus changes and track equipped choices independently for Weapons and Items."
       }
     ],
     "tags": [
-      "Game Design",
-      "HTML5 / Canvas",
-      "Simulation",
-      "Cozy Aesthetic"
+      "Game UI / UX",
+      "Interaction Design",
+      "Motion Design",
+      "Rive",
+      "Luau"
     ],
-    "link": "",
-    "linkLabel": "",
+    "link": "/case-studies/loadout/case-study.pdf",
+    "linkLabel": "Read the Case Study (PDF)",
+    "extraLinks": [
+      {
+        "label": "Play the Interactive Prototype",
+        "url": "/case-studies/loadout/play.html"
+      }
+    ],
     "videos": [],
     "images": [
-      "/images/projects/beekeepers-journey/wip.webp"
-    ],
-    "wip": true
+      "/images/projects/loadout/cover.webp",
+      "/images/projects/loadout/selection.png",
+      "/images/projects/loadout/controls.png",
+      "/images/projects/loadout/mods.png"
+    ]
   },
   {
     "slug": "chibichum",

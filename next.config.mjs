@@ -24,6 +24,7 @@ const nextConfig = {
     return [
       // The project was renamed from "Retro PetZ" to "ChibiChum". Keep the old address working.
       { source: "/work/retro-petz", destination: "/work/chibichum", permanent: true },
+      { source: "/work/beekeepers-journey", destination: "/work/loadout", permanent: false },
       // The app used to be a public file. Old links now go through the developer-only route.
       { source: "/apps/1keyforge-pro.html", destination: "/apps/1keyforge-pro", permanent: false },
     ];

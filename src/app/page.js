@@ -11,7 +11,7 @@ export default async function HomePage() {
   const site = await getSite();
   const projects = await getProjects();
   // Featured picks for the bento teaser — one of each flavor.
-  const featuredSlugs = ["watch-dogs-legion", "military-ops", "beekeepers-journey"];
+  const featuredSlugs = ["watch-dogs-legion", "military-ops", "loadout"];
   const featured = featuredSlugs
     .map((slug) => projects.find((p) => p.slug === slug))
     .filter(Boolean);
